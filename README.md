@@ -44,16 +44,16 @@ TaskFlow/
 
 ## Features
 
-✅ User Authentication (Sign up, Login)
-✅ Task CRUD Operations (Create, Read, Update, Delete)
-✅ Task Status Management (Pending, In Progress, Completed)
-✅ Task Priority Levels (Low, Medium, High)
-✅ Deadline Management with Overdue Indicators
-✅ Advanced Filtering (Status, Priority, Search)
-✅ Sorting Options (Newest, Deadline, Priority)
-✅ JWT Token-based Authentication
-✅ Password Hashing with bcryptjs
-✅ Responsive UI Design
+ User Authentication (Sign up, Login)
+ Task CRUD Operations (Create, Read, Update, Delete)
+ Task Status Management (Pending, In Progress, Completed)
+ Task Priority Levels (Low, Medium, High)
+ Deadline Management with Overdue Indicators
+ Advanced Filtering (Status, Priority, Search)
+ Sorting Options (Newest, Deadline, Priority)
+ JWT Token-based Authentication
+ Password Hashing with bcryptjs
+ Responsive UI Design
 
 ## Prerequisites
 
@@ -193,4 +193,4 @@ When ready to deploy:
 
 ---
 
-Happy Task Managing! 🚀
+Thanks
